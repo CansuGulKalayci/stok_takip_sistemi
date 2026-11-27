@@ -19,3 +19,9 @@ Giriş sistemi olan, ürün ekleme / listeleme / güncelleme / silme (CRUD) yap�
 
 ## Teknolojiler
 PHP 8, MySQL, PDO, HTML5, CSS3, Bootstrap 5
+
+
+## Ekran Görüntüleri
+![Giriş](giris.png)
+![Liste](liste.png)
+![Form](form.png)
